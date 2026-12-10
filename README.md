@@ -1,10 +1,10 @@
-# flutter_application_1
+# treasure_hunt
 
-A new Flutter project.
+Game petualangan teka-teki
 
-## Getting Started
+## Mulai dari mana?
 
-This project is a starting point for a Flutter application.
+Proyek ini dibuat dengan Flutter untuk memenuhi tugas proyek akhir kelompok Pemrograman Mobile.
 
 A few resources to get you started if this is your first Flutter project:
 
